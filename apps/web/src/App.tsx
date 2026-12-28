@@ -13,7 +13,8 @@ import type {
   Reflection, Task, WatchFeed,
 } from "./types";
 import { playChime, unlockChime } from "./lib/chime";
-import StudyLab from "./StudyLab";\nimport Planner from "./Planner";
+import StudyLab from "./StudyLab";
+import Planner from "./Planner";
 
 type View = "wall" | "focus" | "study" | "plan" | "goals" | "opps" | "more";
 type FocusState = { task: Task; secondsLeft: number; sessionId: string | null };
